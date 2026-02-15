@@ -1,0 +1,39 @@
+.cardGroup{
+    position: relative;
+}
+
+.removeButton{
+    position: absolute;
+    right: -5px;
+    top: -5px;
+    border-radius: 100px;
+    background-color: red;
+    border: 0;
+    height: 30px;
+    width: 30px;
+    cursor: pointer;
+    font-size: large;
+}
+
+.categoryCard{
+    padding: 20px;
+    background-color: aliceblue;
+    border-radius: 20px;
+    width: 280px;
+    height: 254px;
+    cursor: pointer;
+}
+
+.categoryCard:hover{
+    background-color: yellowgreen;
+}
+
+.categoryImg{
+    height: 100px;
+    width: 100px;
+}
+
+.categoryTitle{
+    margin-top: 20px;
+    color: black;
+}

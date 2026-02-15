@@ -1,0 +1,94 @@
+.background{
+    background-color: rgba(0, 0, 0, 0.438) ;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.categoryCreator{
+    position: absolute;
+    display: grid;
+    grid-template-columns: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: burlywood;
+    padding: 0 10px 20px 10px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.exit{
+    margin-left: 95%;
+    background-color: red;
+    font-size: large;
+    font-weight: bold;
+    border-radius: 1000px;
+    border: 1px solid black;
+    cursor: pointer;
+    height: 27px;
+    width: 27px;
+}
+
+label{
+    text-align: start;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.inputList{
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    overflow-y: auto;
+    background-color: rgb(161, 130, 88);
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.inputList::-webkit-scrollbar {
+    width: 10px;
+}
+
+.inputList::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+
+
+.categoryCreator h3 ,input, .addButton{
+    margin-bottom: 20px;
+}
+
+.addButton{
+    display: grid;
+    grid-template-columns: auto auto;
+    column-gap: 20px;
+    margin-top: 20px;
+}
+
+.addButton button{
+    border-radius: 20px;
+    border: 2px solid black;
+    padding: 6px;
+    font-size: large;
+    cursor: pointer;
+}
+
+.add{
+    background-color: green;
+}
+
+.add.disabled{
+    background-color: gray;
+    cursor: default;
+}
+
+.cancel{
+    background-color: red;
+}

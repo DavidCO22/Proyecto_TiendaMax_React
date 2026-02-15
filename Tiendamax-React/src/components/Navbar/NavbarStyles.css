@@ -1,0 +1,176 @@
+.navbar{
+  background-color: burlywood;
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 75px;
+  padding: 0 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* LOGIN BUTTON */
+
+.log-button {
+  border-radius: 8px;
+  border: 1px solid gray;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+.log-button:hover {
+  border-color: #646cff;
+}
+.log-button:focus,
+.log-button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* LOGO */
+
+.image-logo{
+  height: 100%;
+  border:none;
+  background-color: transparent;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.image-logo img{
+  height: 100%;
+  width: auto;
+}
+
+/* LINKS DESKTOP */
+
+.nav-links{
+  display:flex;
+  height: 100%;
+}
+    
+.navLink{
+  padding: 0 12px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  font-size: 25px;
+  font-weight: bold;
+  color: black;
+}
+
+.navLink:hover{
+  background-color: green;
+  color: white;
+}
+
+.navLink.active{
+  background-color: darkgreen;
+  border-bottom: 4px solid rgb(1, 58, 1);
+  color: white;
+}
+
+/* LOGIN */
+
+.nav-login{
+  margin-left: auto;
+}
+
+/* USER DROPDOWN */
+
+.nav-user-options{
+  position:absolute;
+  right: 10px;
+  top: 100%;
+  margin-top: 6px;
+
+  display: flex;
+  flex-direction: column;
+  width: 180px;
+
+  background-color: #1f1f1f;
+  border-radius: 8px;
+  overflow: hidden;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+
+  animation: dropdownFade 0.15s ease;
+}
+
+.nav-user-options button{
+  background: none;
+  border: none;
+  color: white;
+  padding: 12px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.nav-user-options button:hover{
+  background-color: #333;
+}
+
+/* MOBILE BUTTON */
+
+.nav-mobile-button{
+  display: none;
+  background: transparent;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* MOBILE MENU */
+
+.nav-mobile-links{
+  position: absolute;
+  left: 10px;
+  top: 100%;
+  margin-top: 6px;
+
+  display: flex;
+  flex-direction: column;
+
+  background-color: burlywood;
+  border-radius: 8px;
+  
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+
+  animation: dropdownFade 0.15s ease;
+}
+
+.nav-mobile-links a{
+  padding: 10px 16px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 650px) {
+
+  .nav-links{
+    display: none;
+  }
+
+  .nav-mobile-button{
+    display: block;
+  }
+
+}
+
+/* ANIMATION */
+
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

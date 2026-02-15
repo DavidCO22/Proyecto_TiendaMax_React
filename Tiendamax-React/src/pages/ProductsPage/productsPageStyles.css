@@ -1,0 +1,68 @@
+.productMenu{
+    position: relative;
+}
+
+.title{
+    margin-bottom: 30px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.searchBox{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.searchInput{
+    width: 50%;
+}
+
+.cardsProducts{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    column-gap: 30px;
+    row-gap: 30px;
+    justify-content: center;
+}
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+.paginationButton{
+margin: 0 5px;
+    padding: 10px 15px;
+    border: none;
+    background-color: lightgray;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.paginationButton.active{
+    background-color: gray;
+   
+}
+
+
+
+@media (max-width: 1300px){
+    .cardsProducts{
+        grid-template-columns: auto auto auto;
+    }
+}
+
+@media (max-width: 970px){
+    .cardsProducts{
+        grid-template-columns: auto auto;
+    }
+}
+
+@media (max-width: 650px){
+    .cardsProducts{
+        grid-template-columns: auto;
+    }
+}

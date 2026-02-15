@@ -1,0 +1,33 @@
+.title{
+    margin-bottom: 30px;
+    margin-top: 20px;
+    text-align: center;
+} 
+
+
+.categoryMenu{
+    position: relative;
+}
+
+
+
+.cards{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 30px;
+    row-gap: 30px;
+    justify-content: center;
+}
+
+
+@media (max-width: 865px){
+    .cards{
+        grid-template-columns: auto auto;
+    }
+}
+
+@media (max-width: 575px){
+    .cards{
+        grid-template-columns: auto;
+    }
+}
